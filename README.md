@@ -13,9 +13,13 @@ I'm an MCA graduate interested in Python, problem solving, and AI/ML.
 
 ## 🚀 Projects
 
-- 🔹 **Resume Analyzer**  
-  AI-assisted project that analyzes resumes and provides insights.  
-  👉 https://github.com/AyanAhamed333/Resume_Analyzer  
+- 🔹 **Smart Resume Analyzer & RAG Chatbot**  
+  An aesthetic full-stack RAG application built with FastAPI, local Sentence-Transformers, ChromaDB, and Groq (Llama-3.1). Features dynamic PDF text extraction, custom newline-aware chunking, similarity threshold checks, and match score statistics history.  
+  👉 https://github.com/AyanAhamed333/resume-analyzer-rag  
+
+- 🔹 **FastAPI Inventory System**  
+  A robust inventory management system built with FastAPI, implementing product tracking, CRUD operations, sales records, and SQLite database storage.  
+  👉 https://github.com/AyanAhamed333/inventory-system  
 
 - 🔹 **Hospital Management System**  
   Console-based Java application to manage hospital operations using OOP concepts.  
@@ -32,6 +36,7 @@ I'm an MCA graduate interested in Python, problem solving, and AI/ML.
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) 
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi&logoColor=white) 
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) 
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) 
