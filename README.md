@@ -18,8 +18,8 @@ I'm an MCA graduate interested in Python, problem solving, and AI/ML.
   👉 https://github.com/AyanAhamed333/resume-analyzer-rag  
 
 - 🔹 **FastAPI Inventory System**  
-  A robust inventory management system built with FastAPI, implementing product tracking, CRUD operations, sales records, and SQLite database storage.  
-  👉 https://github.com/AyanAhamed333/inventory-system  
+  A scalable, full-stack inventory management system built with FastAPI and React, featuring secure JWT authentication and role-based access control (RBAC).  
+  👉 https://github.com/AyanAhamed333/fastapi-inventory-system  
 
 - 🔹 **Hospital Management System**  
   Console-based Java application to manage hospital operations using OOP concepts.  
